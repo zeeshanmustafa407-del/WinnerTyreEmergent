@@ -19,7 +19,7 @@ export function ReviewsSection() {
           <div>
             <SectionHead kicker={t("reviews.kicker")} title={t("reviews.h2")} sub={t("reviews.sub")} testid="reviews" />
             <Reveal>
-              <div className="mt-8 rounded-lg border border-zinc-800/80 bg-panel p-6">
+              <div className="mt-8 rounded-lg border border-border bg-panel p-6">
                 <p className="font-heading text-6xl font-extrabold tracking-tight text-gold" dir="ltr">
                   {b.rating}
                 </p>
@@ -48,13 +48,13 @@ export function ReviewsSection() {
               <Reveal key={r.date_text + i} delay={(i % 2) * 80} className={i % 2 === 1 ? "sm:mt-8" : ""}>
                 <figure
                   data-testid={`review-card-${i + 1}`}
-                  className="flex h-full flex-col rounded-lg border border-zinc-800/80 bg-panel p-6 transition-all duration-200 hover:-translate-y-0.5 hover:border-gold/40"
+                  className="flex h-full flex-col rounded-lg border border-border bg-panel p-6 transition-all duration-200 hover:-translate-y-0.5 hover:border-gold/40"
                 >
                   <Quote className="h-5 w-5 text-gold/70" aria-hidden />
-                  <blockquote className="mt-3 flex-1 text-[13px] leading-relaxed text-zinc-300">{r.text}</blockquote>
-                  <figcaption className="mt-5 flex items-center justify-between border-t border-zinc-800/80 pt-4">
+                  <blockquote className="mt-3 flex-1 text-[13px] leading-relaxed text-muted-foreground">{r.text}</blockquote>
+                  <figcaption className="mt-5 flex items-center justify-between border-t border-border pt-4">
                     <Stars rating={r.rating} />
-                    <span className="text-[11px] font-semibold uppercase tracking-wider text-zinc-500" dir="ltr">
+                    <span className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground" dir="ltr">
                       {r.source} · {r.date_text}
                     </span>
                   </figcaption>

@@ -55,7 +55,7 @@ export function LocationSection() {
   ];
 
   return (
-    <section data-testid="location-section" className="border-y border-zinc-800/80 bg-panel">
+    <section data-testid="location-section" className="border-y border-border bg-panel">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-20 sm:px-6 lg:grid-cols-2 lg:px-8">
         <div>
           <SectionHead kicker={t("location.kicker")} title={t("location.h2")} sub={t("location.sub")} testid="location" />
@@ -63,11 +63,11 @@ export function LocationSection() {
             {rows.map((r) => (
               <Reveal key={r.testid}>
                 <div data-testid={`location-row-${r.testid}`} className="flex items-start gap-4">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md border border-zinc-800 bg-card">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md border border-border bg-card">
                     <r.icon className="h-4 w-4 text-gold" aria-hidden />
                   </span>
                   <div className="min-w-0">
-                    <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-zinc-500">{r.label}</p>
+                    <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">{r.label}</p>
                     {r.href ? (
                       <a
                         href={r.href}
@@ -103,7 +103,7 @@ export function LocationSection() {
               <a
                 href={TEL_HREF}
                 data-testid="location-call-button"
-                className="inline-flex h-11 flex-1 items-center justify-center gap-2 rounded-md border border-zinc-700 px-6 text-sm font-semibold text-foreground transition-colors duration-200 hover:border-gold hover:text-gold"
+                className="inline-flex h-11 flex-1 items-center justify-center gap-2 rounded-md border border-border px-6 text-sm font-semibold text-foreground transition-colors duration-200 hover:border-gold hover:text-gold"
               >
                 <Phone className="h-4 w-4" aria-hidden />
                 {t("location.call")}
@@ -113,7 +113,7 @@ export function LocationSection() {
         </div>
 
         <Reveal delay={150} className="min-h-80">
-          <div className="h-full overflow-hidden rounded-lg border border-zinc-800/80">
+          <div className="h-full overflow-hidden rounded-lg border border-border">
             <iframe
               src={b.maps_embed}
               title="Winner Tyre Trading on Google Maps — 26 Al Kassarat St, Doha"

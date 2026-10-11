@@ -27,7 +27,7 @@ function ServiceCard({
       <article
         data-testid={`service-card-${service.slug}`}
         className={cn(
-          "group relative flex h-full min-h-56 flex-col justify-end overflow-hidden rounded-lg border border-zinc-800/80 bg-panel transition-all duration-200 hover:-translate-y-1 hover:border-gold/40",
+          "group relative flex h-full min-h-56 flex-col justify-end overflow-hidden rounded-lg border border-border bg-panel transition-all duration-200 hover:-translate-y-1 hover:border-gold/40",
           tall && "min-h-80",
         )}
       >
@@ -45,7 +45,7 @@ function ServiceCard({
           <h3 className={cn("font-heading font-bold tracking-tight text-white", tall ? "text-2xl" : "text-lg")}>
             {pick(lang, service.name_en, service.name_ar)}
           </h3>
-          <p className={cn("mt-2 max-w-md text-[13px] leading-relaxed text-zinc-300", tall && "text-sm")}>
+          <p className={cn("mt-2 max-w-md text-[13px] leading-relaxed text-muted-foreground", tall && "text-sm")}>
             {pick(lang, service.desc_en, service.desc_ar)}
           </p>
           <div className="mt-4 flex items-center gap-5">
@@ -60,7 +60,7 @@ function ServiceCard({
             <Link
               to={`/services#${service.slug}`}
               data-testid={`service-details-${service.slug}`}
-              className="text-[13px] font-medium text-zinc-400 transition-colors duration-200 hover:text-white"
+              className="text-[13px] font-medium text-muted-foreground transition-colors duration-200 hover:text-foreground"
             >
               {t("services.details") ?? ""}
             </Link>
@@ -106,13 +106,13 @@ export function ServicesSection() {
           <Reveal delay={120}>
             <article
               data-testid="service-card-24hour"
-              className="mt-4 flex flex-col items-start gap-6 overflow-hidden rounded-lg border border-gold/30 bg-gradient-to rtl:bg-gradient-to-l from-[#221A08] to-panel p-6 sm:flex-row sm:items-center sm:justify-between md:p-8"
+              className="mt-4 flex flex-col items-start gap-6 overflow-hidden rounded-lg border border-gold/30 bg-gradient-to rtl:bg-gradient-to-l from-gold-tint to-panel p-6 sm:flex-row sm:items-center sm:justify-between md:p-8"
             >
               <div className="max-w-xl">
                 <h3 className="font-heading text-xl font-bold tracking-tight text-gold sm:text-2xl">
                   {pick(lang, rest[5].name_en, rest[5].name_ar)}
                 </h3>
-                <p className="mt-2 text-sm leading-relaxed text-zinc-300">
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                   {pick(lang, rest[5].desc_en, rest[5].desc_ar)}
                 </p>
               </div>

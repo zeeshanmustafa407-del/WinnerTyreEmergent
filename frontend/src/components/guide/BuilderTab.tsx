@@ -32,7 +32,7 @@ export function BuilderTab() {
         <h3 className="font-heading text-lg font-bold tracking-tight">1 · Theme Builder templates</h3>
         <div className="mt-5 space-y-3">
           {TEMPLATES.map(([name, where, spec]) => (
-            <div key={name} className="rounded-md border border-zinc-800 bg-panel p-4">
+            <div key={name} className="rounded-md border border-border bg-panel p-4">
               <p className="text-sm font-bold text-foreground">
                 {name} <span className="ms-2 font-normal text-[12px] text-gold">{where}</span>
               </p>
@@ -48,7 +48,7 @@ export function BuilderTab() {
           Build top-to-bottom with Elementor Flexbox Containers. Every section uses ONE outer full-width container
           (padding 80/56) holding an inner 1200px container — no deeper nesting.
         </p>
-        <div className="mt-5 overflow-x-auto rounded-md border border-zinc-800">
+        <div className="mt-5 overflow-x-auto rounded-md border border-border">
           <Table>
             <TableHeader>
               <TableRow className="hover:bg-transparent">

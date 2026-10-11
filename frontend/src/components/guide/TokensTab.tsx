@@ -3,19 +3,19 @@ import { Alert } from "./Alert";
 
 // Guide tab 2 — the exact design tokens to enter into Elementor Site Settings.
 const COLORS: [string, string, string][] = [
-  ["Page background", "#0B0C0E", "Body background — near-black graphite"],
-  ["Panel", "#121418", "Cards, header glass, footer"],
-  ["Panel elevated", "#1A1D24", "Hover panels, secondary surfaces, inputs at rest"],
-  ["Brand gold", "#DAA520", "Primary accent: buttons, links, kicker labels, CTA band"],
-  ["Gold hover", "#F5C242", "Button hover state, active nav"],
-  ["Gold deep", "#8A6D1C", "Kicker + numerals on the light band"],
-  ["Gold tint", "#221A08", "Badges, gold-border callouts, 24/7 banner gradient"],
-  ["Text primary", "#F4F4F5", "Body text on dark"],
-  ["Text muted", "#A1A1AA", "Secondary text, captions"],
-  ["Border", "rgba(255,255,255,0.08)", "All 1px card/section borders"],
-  ["Light band bg", "#F8FAFC", "The single light section (Why Choose Us)"],
-  ["Light band text", "#090A0C", "Headings on the light band"],
-  ["Error", "#EF4444", "Form errors"],
+  ["Page background", "#FFFFFF", "Body background — pure white, the field the logo sits on"],
+  ["Panel", "#FAF8F3", "Warm off-white — alternating section bands, inner-page heroes"],
+  ["Panel 2", "#F4F1E7", "Footer, deeper band separation"],
+  ["Brand gold", "#C29E2F", "From the logo crown. Solid fills: buttons, bars, rules — ink text on top (8.2:1)"],
+  ["Gold soft (hover)", "#E8CE74", "Button hover state, large numerals"],
+  ["Gold deep", "#7A5F15", "Gold TEXT on white — kickers, active nav, links (6.0:1 AA). Plain gold fails here"],
+  ["Gold tint", "#FBF7EA", "Badges, gold-border callouts, 24/7 banner gradient"],
+  ["Ink / text primary", "#0B0B0C", "Logo black — all headings and body copy"],
+  ["Text muted", "#57575E", "Secondary text, captions (7.0:1 on white)"],
+  ["Border", "rgba(11,11,12,0.10)", "All 1px card/section borders"],
+  ["Ink band bg", "#0B0B0C", "The single dark section (Why Choose Us) + announcement strip"],
+  ["On-ink text", "#FFFFFF", "Headings on the ink band; body at white/70"],
+  ["Error", "#DC2626", "Form errors"],
   ["Success", "#22C55E", "Form success state"],
 ];
 
@@ -33,7 +33,7 @@ const SPACING: [string, string][] = [
   ["Section padding", "80px top/bottom desktop · 56px mobile"],
   ["Block gap", "40px between section internals · 16px inside card grids"],
   ["Radius", "8px cards/buttons — sharp, automotive; never pill cards"],
-  ["Shadow", "0 12px 40px rgba(0,0,0,0.6) on elevated elements only"],
+  ["Shadow", "0 12px 32px rgba(11,11,12,0.08) on hover-lifted cards only"],
   ["Touch targets", "min 44×44px on mobile (Apple HIG)"],
 ];
 
@@ -43,10 +43,10 @@ export function TokensTab() {
       <section data-testid="guide-colors">
         <h3 className="font-heading text-lg font-bold tracking-tight">1 · Global colours</h3>
         <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground">
-          Enter under <strong className="text-foreground">Site Settings → Global Colors</strong>. Derived from the
-          shop's actual emblem (gold #DAA520, black, white) — one accent, restrained.
+          Enter under <strong className="text-foreground">Site Settings → Global Colors</strong>. Taken directly from the
+          shop's own logo — crown gold #C29E2F, logo black, white field. One accent, restrained.
         </p>
-        <div className="mt-5 overflow-x-auto rounded-md border border-zinc-800">
+        <div className="mt-5 overflow-x-auto rounded-md border border-border">
           <Table>
             <TableHeader>
               <TableRow className="hover:bg-transparent">
@@ -61,7 +61,7 @@ export function TokensTab() {
                   <TableCell className="font-semibold text-foreground">{token}</TableCell>
                   <TableCell>
                     <span className="inline-flex items-center gap-2 font-mono text-xs text-gold" dir="ltr">
-                      <span className="h-4 w-4 rounded-sm border border-zinc-700" style={{ background: value.startsWith("#") ? value : "rgba(255,255,255,0.08)" }} aria-hidden />
+                      <span className="h-4 w-4 rounded-sm border border-border" style={{ background: value.startsWith("#") ? value : "rgba(255,255,255,0.08)" }} aria-hidden />
                       {value}
                     </span>
                   </TableCell>
@@ -75,7 +75,7 @@ export function TokensTab() {
 
       <section data-testid="guide-typography">
         <h3 className="font-heading text-lg font-bold tracking-tight">2 · Global typography</h3>
-        <div className="mt-5 overflow-x-auto rounded-md border border-zinc-800">
+        <div className="mt-5 overflow-x-auto rounded-md border border-border">
           <Table>
             <TableHeader>
               <TableRow className="hover:bg-transparent">
@@ -99,7 +99,7 @@ export function TokensTab() {
         <h3 className="font-heading text-lg font-bold tracking-tight">3 · Layout tokens</h3>
         <div className="mt-5 space-y-2">
           {SPACING.map(([k, v]) => (
-            <div key={k} className="flex flex-col gap-0.5 rounded-md border border-zinc-800 bg-panel p-4 sm:flex-row sm:items-center sm:gap-6">
+            <div key={k} className="flex flex-col gap-0.5 rounded-md border border-border bg-panel p-4 sm:flex-row sm:items-center sm:gap-6">
               <span className="w-44 shrink-0 text-sm font-semibold text-foreground">{k}</span>
               <span className="text-[13px] text-muted-foreground">{v}</span>
             </div>

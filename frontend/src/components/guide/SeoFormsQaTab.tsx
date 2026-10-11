@@ -101,7 +101,7 @@ export function SeoFormsQaTab() {
           Arabic pages get equivalent AR titles/descriptions set in Polylang. Targets: tyre shop in Doha, tyres in
           Doha Qatar, car tyre replacement Doha, wheel alignment/balancing Doha — used naturally, never stuffed.
         </p>
-        <div className="mt-5 overflow-x-auto rounded-md border border-zinc-800">
+        <div className="mt-5 overflow-x-auto rounded-md border border-border">
           <Table>
             <TableHeader>
               <TableRow className="hover:bg-transparent">
@@ -125,7 +125,7 @@ export function SeoFormsQaTab() {
 
       <section data-testid="guide-forms">
         <h3 className="font-heading text-lg font-bold tracking-tight">3 · The enquiry form (Fluent Forms)</h3>
-        <div className="mt-5 overflow-x-auto rounded-md border border-zinc-800">
+        <div className="mt-5 overflow-x-auto rounded-md border border-border">
           <Table>
             <TableHeader>
               <TableRow className="hover:bg-transparent">
@@ -159,7 +159,7 @@ export function SeoFormsQaTab() {
         <h3 className="font-heading text-lg font-bold tracking-tight">4 · Conversion tracking (GA4)</h3>
         <div className="mt-5 space-y-2">
           {EVENTS.map(([name, trigger]) => (
-            <div key={name} className="flex flex-col gap-0.5 rounded-md border border-zinc-800 bg-panel p-4 sm:flex-row sm:items-center sm:gap-6">
+            <div key={name} className="flex flex-col gap-0.5 rounded-md border border-border bg-panel p-4 sm:flex-row sm:items-center sm:gap-6">
               <code className="w-40 shrink-0 text-[13px] font-bold text-gold" dir="ltr">{name}</code>
               <span className="text-[13px] text-muted-foreground">{trigger}</span>
             </div>
@@ -175,7 +175,7 @@ export function SeoFormsQaTab() {
         <h3 className="font-heading text-lg font-bold tracking-tight">5 · Production QA — 20-point gate</h3>
         <ol className="mt-5 grid gap-2 sm:grid-cols-2">
           {QA.map((item, i) => (
-            <li key={i} data-testid={`qa-item-${i + 1}`} className="flex items-start gap-3 rounded-md border border-zinc-800 bg-panel p-3.5 text-[13px] leading-relaxed text-muted-foreground">
+            <li key={i} data-testid={`qa-item-${i + 1}`} className="flex items-start gap-3 rounded-md border border-border bg-panel p-3.5 text-[13px] leading-relaxed text-muted-foreground">
               <span className="font-heading text-xs font-extrabold text-gold" dir="ltr">{String(i + 1).padStart(2, "0")}</span>
               {item}
             </li>

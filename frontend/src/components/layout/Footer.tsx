@@ -21,27 +21,24 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer data-testid="footer" className="border-t border-zinc-800/80 bg-panel">
+    <footer data-testid="footer" className="border-t border-border bg-panel-2">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:grid-cols-2 sm:px-6 lg:grid-cols-4 lg:px-8">
         <div>
-          <div className="flex items-center gap-3">
-            <img
-              src="/winner-logo.jpg"
-              alt="Winner Tyre Trading logo"
-              className="h-11 w-11 rounded-full bg-white p-0.5 ring-1 ring-gold/40"
-              width={44}
-              height={44}
-              loading="lazy"
-            />
-            <p className="font-heading text-base font-bold tracking-tight">{lang === "ar" ? b.name_ar : b.name_en}</p>
-          </div>
+          <img
+            src="/winner-logo-full.png"
+            alt={`${lang === "ar" ? b.name_ar : b.name_en} logo`}
+            className="h-12 w-auto object-contain"
+            width={206}
+            height={95}
+            loading="lazy"
+          />
           <p className="mt-4 text-sm leading-relaxed text-muted-foreground">{t("footer.blurb")}</p>
           <a
             href={b.gbp_url}
             target="_blank"
             rel="noopener noreferrer"
             data-testid="footer-rating-badge"
-            className="mt-4 inline-flex items-center gap-2 rounded-full border border-gold/30 bg-[#221A08] px-3 py-1.5 text-xs font-semibold text-gold"
+            className="mt-4 inline-flex items-center gap-2 rounded-full border border-gold/30 bg-gold-tint px-3 py-1.5 text-xs font-semibold text-gold-deep"
           >
             <Star className="h-3.5 w-3.5 fill-gold text-gold" aria-hidden />
             {b.rating} · {b.review_count} Google
@@ -49,11 +46,11 @@ export function Footer() {
         </div>
 
         <nav aria-label="Footer">
-          <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-zinc-400">{t("footer.links")}</h3>
+          <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground">{t("footer.links")}</h3>
           <ul className="mt-4 space-y-2.5">
             {QUICK.map((q) => (
               <li key={q.to}>
-                <Link to={q.to} data-testid={`footer-link-${q.key.split(".")[1]}`} className="text-sm text-zinc-300 transition-colors hover:text-gold">
+                <Link to={q.to} data-testid={`footer-link-${q.key.split(".")[1]}`} className="text-sm text-muted-foreground transition-colors hover:text-gold-deep">
                   {t(q.key)}
                 </Link>
               </li>
@@ -62,14 +59,14 @@ export function Footer() {
         </nav>
 
         <div>
-          <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-zinc-400">{t("footer.services")}</h3>
+          <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground">{t("footer.services")}</h3>
           <ul className="mt-4 space-y-2.5">
             {content.services.map((s) => (
               <li key={s.slug}>
                 <Link
                   to={`/services#${s.slug}`}
                   data-testid={`footer-service-${s.slug}`}
-                  className="text-sm text-zinc-300 transition-colors hover:text-gold"
+                  className="text-sm text-muted-foreground transition-colors hover:text-gold-deep"
                 >
                   {pick(lang, s.name_en, s.name_ar)}
                 </Link>
@@ -79,14 +76,14 @@ export function Footer() {
         </div>
 
         <div>
-          <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-zinc-400">{t("footer.contact")}</h3>
-          <ul className="mt-4 space-y-3 text-sm text-zinc-300">
+          <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground">{t("footer.contact")}</h3>
+          <ul className="mt-4 space-y-3 text-sm text-muted-foreground">
             <li className="flex items-start gap-2.5">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-gold" aria-hidden />
               <span>{pick(lang, b.address_en, b.address_ar)}</span>
             </li>
             <li>
-              <a href={TEL_HREF} data-testid="footer-phone-link" className="flex items-center gap-2.5 transition-colors hover:text-gold">
+              <a href={TEL_HREF} data-testid="footer-phone-link" className="flex items-center gap-2.5 transition-colors hover:text-gold-deep">
                 <Phone className="h-4 w-4 shrink-0 text-gold" aria-hidden />
                 <span dir="ltr">{b.phone}</span>
               </a>
@@ -97,7 +94,7 @@ export function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 data-testid="footer-whatsapp-link"
-                className="flex items-center gap-2.5 transition-colors hover:text-gold"
+                className="flex items-center gap-2.5 transition-colors hover:text-gold-deep"
               >
                 <MessageCircle className="h-4 w-4 shrink-0 text-gold" aria-hidden />
                 {t("location.wa")}
@@ -107,7 +104,7 @@ export function Footer() {
               <a
                 href={`mailto:${b.email}`}
                 data-testid="footer-email-link"
-                className="flex items-center gap-2.5 transition-colors hover:text-gold"
+                className="flex items-center gap-2.5 transition-colors hover:text-gold-deep"
               >
                 <Mail className="h-4 w-4 shrink-0 text-gold" aria-hidden />
                 {b.email}
@@ -121,19 +118,19 @@ export function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-zinc-800/80">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-5 text-xs text-zinc-500 sm:px-6 lg:px-8">
+      <div className="border-t border-border">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-5 text-xs text-muted-foreground sm:px-6 lg:px-8">
           <p data-testid="footer-copyright">
             © {year} {lang === "ar" ? b.name_ar : b.name_en}. {t("footer.rights")}
           </p>
           <div className="flex items-center gap-5">
-            <Link to="/privacy" data-testid="footer-privacy-link" className="transition-colors hover:text-gold">
+            <Link to="/privacy" data-testid="footer-privacy-link" className="transition-colors hover:text-gold-deep">
               {t("footer.privacy")}
             </Link>
-            <Link to="/terms" data-testid="footer-terms-link" className="transition-colors hover:text-gold">
+            <Link to="/terms" data-testid="footer-terms-link" className="transition-colors hover:text-gold-deep">
               {t("footer.terms")}
             </Link>
-            <Link to="/wp-guide" data-testid="footer-guide-link" className="transition-colors hover:text-gold">
+            <Link to="/wp-guide" data-testid="footer-guide-link" className="transition-colors hover:text-gold-deep">
               {t("footer.guide")}
             </Link>
           </div>

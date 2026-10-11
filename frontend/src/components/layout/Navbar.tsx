@@ -38,25 +38,20 @@ export function Navbar() {
       className={cn(
         "sticky top-0 z-40 w-full transition-all duration-300",
         scrolled
-          ? "border-b border-zinc-800/80 bg-zinc-950/85 shadow-[0_12px_40px_rgba(0,0,0,0.45)] backdrop-blur-xl"
-          : "border-b border-transparent bg-background/60 backdrop-blur-sm",
+          ? "border-b border-border bg-background/90 shadow-[0_8px_30px_rgba(11,11,12,0.08)] backdrop-blur-xl"
+          : "border-b border-transparent bg-background/70 backdrop-blur-sm",
       )}
     >
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
         <Link to="/" data-testid="navbar-logo-link" className="flex min-w-0 items-center gap-3">
           <img
-            src="/winner-logo.jpg"
-            alt="Winner Tyre Trading logo"
-            className="h-10 w-10 shrink-0 rounded-full bg-white p-0.5 ring-1 ring-gold/40"
-            width={40}
-            height={40}
+            src="/winner-logo-full.png"
+            alt={`${name} — tyre shop in Doha, Qatar`}
+            className="h-11 w-auto shrink-0 object-contain"
+            width={206}
+            height={95}
           />
-          <span className="min-w-0 leading-tight">
-            <span className="block truncate font-heading text-[15px] font-bold tracking-tight">{name}</span>
-            <span className="block text-[10px] font-semibold uppercase tracking-[0.22em] text-gold">
-              {t("footer.mv")} · 24/7
-            </span>
-          </span>
+          <span className="sr-only">{name}</span>
         </Link>
 
         <nav className="hidden items-stretch gap-7 self-stretch lg:flex" aria-label="Primary">
@@ -68,7 +63,7 @@ export function Navbar() {
               className={({ isActive }) =>
                 cn(
                   "group relative flex items-center text-sm transition-colors duration-200",
-                  isActive ? "text-gold" : "text-zinc-300 hover:text-white",
+                  isActive ? "text-gold-deep font-semibold" : "text-muted-foreground hover:text-foreground",
                 )
               }
             >
@@ -94,7 +89,7 @@ export function Navbar() {
             onClick={toggle}
             data-testid="lang-toggle-button"
             aria-label={lang === "en" ? "التبديل إلى العربية" : "Switch to English"}
-            className="flex h-9 items-center gap-1.5 rounded-full border border-zinc-700/80 px-3 text-xs font-semibold text-zinc-300 transition-colors duration-200 hover:border-gold/50 hover:text-gold"
+            className="flex h-9 items-center gap-1.5 rounded-full border border-border px-3 text-xs font-semibold text-muted-foreground transition-colors duration-200 hover:border-gold hover:text-gold-deep"
           >
             <Globe className="h-3.5 w-3.5" aria-hidden />
             {lang === "en" ? "عربي" : "EN"}
@@ -116,13 +111,13 @@ export function Navbar() {
                   type="button"
                   data-testid="mobile-menu-button"
                   aria-label={t("nav.menu")}
-                  className="flex h-10 w-10 items-center justify-center rounded-md border border-zinc-700/80 text-zinc-200 transition-colors hover:border-gold/50 hover:text-gold lg:hidden"
+                  className="flex h-10 w-10 items-center justify-center rounded-md border border-border text-foreground transition-colors hover:border-gold hover:text-gold-deep lg:hidden"
                 />
               }
             >
               <Menu className="h-5 w-5" aria-hidden />
             </SheetTrigger>
-            <SheetContent side="right" className="w-80 border-zinc-800 bg-panel">
+            <SheetContent side="right" className="w-80 border-border bg-background">
               <SheetTitle className="sr-only">{t("nav.menu")}</SheetTitle>
               <div className="mt-8 flex flex-col gap-1">
                 {NAV_ITEMS.map((item) => (
@@ -134,7 +129,7 @@ export function Navbar() {
                     className={({ isActive }) =>
                       cn(
                         "rounded-md px-3 py-3 text-base font-medium transition-colors",
-                        isActive ? "bg-secondary text-gold" : "text-zinc-200 hover:bg-secondary/60",
+                        isActive ? "bg-gold-tint text-gold-deep font-semibold" : "text-foreground hover:bg-secondary",
                       )
                     }
                   >
@@ -153,8 +148,7 @@ export function Navbar() {
                   type="button"
                   onClick={toggle}
                   data-testid="mobile-lang-toggle-button"
-                  className="mt-2 flex h-11 items-center justify-center gap-2 rounded-md border border-zinc-700 text-sm font-semibold text-zinc-200"
-                >
+                  className="mt-2 flex h-11 items-center justify-center gap-2 rounded-md border border-border text-sm font-semibold text-foreground"                >
                   <Globe className="h-4 w-4" aria-hidden />
                   {lang === "en" ? "العربية" : "English"}
                 </button>

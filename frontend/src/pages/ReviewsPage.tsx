@@ -21,7 +21,7 @@ export default function ReviewsPage() {
       <section className="bg-background">
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <Reveal>
-            <div className="flex flex-wrap items-center justify-between gap-6 rounded-lg border border-gold/30 bg-gradient-to-r from-[#221A08] to-panel p-6 rtl:bg-gradient-to-l sm:p-8">
+            <div className="flex flex-wrap items-center justify-between gap-6 rounded-lg border border-gold/30 bg-gradient-to-r from-gold-tint to-panel p-6 rtl:bg-gradient-to-l sm:p-8">
               <div className="flex items-center gap-6">
                 <p className="font-heading text-6xl font-extrabold tracking-tight text-gold" dir="ltr">
                   {b.rating}
@@ -51,11 +51,11 @@ export default function ReviewsPage() {
               <Reveal key={r.date_text + i} delay={(i % 3) * 60}>
                 <figure
                   data-testid={`reviews-page-card-${i + 1}`}
-                  className="flex h-full flex-col rounded-lg border border-zinc-800/80 bg-panel p-6 transition-all duration-200 hover:-translate-y-0.5 hover:border-gold/40"
+                  className="flex h-full flex-col rounded-lg border border-border bg-panel p-6 transition-all duration-200 hover:-translate-y-0.5 hover:border-gold/40"
                 >
                   <Stars rating={r.rating} />
-                  <blockquote className="mt-4 flex-1 text-[13px] leading-relaxed text-zinc-300">{r.text}</blockquote>
-                  <figcaption className="mt-5 border-t border-zinc-800/80 pt-4 text-[11px] font-semibold uppercase tracking-wider text-zinc-500" dir="ltr">
+                  <blockquote className="mt-4 flex-1 text-[13px] leading-relaxed text-muted-foreground">{r.text}</blockquote>
+                  <figcaption className="mt-5 border-t border-border pt-4 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground" dir="ltr">
                     {r.source} · {r.date_text}
                   </figcaption>
                 </figure>

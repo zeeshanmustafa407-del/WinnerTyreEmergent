@@ -8,12 +8,12 @@ export function MobileStickyBar() {
   return (
     <div
       data-testid="mobile-sticky-bar"
-      className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-3 border-t border-zinc-800 bg-zinc-950/90 backdrop-blur-xl md:hidden"
+      className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-3 border-t border-border bg-background/95 shadow-[0_-6px_24px_rgba(11,11,12,0.10)] backdrop-blur-xl md:hidden"
     >
       <a
         href={TEL_HREF}
         data-testid="sticky-call-button"
-        className="flex h-14 flex-col items-center justify-center gap-0.5 text-[11px] font-semibold text-foreground transition-colors hover:text-gold"
+        className="flex h-14 flex-col items-center justify-center gap-0.5 text-[11px] font-semibold text-foreground transition-colors hover:text-gold-deep"
       >
         <Phone className="h-4 w-4 text-gold" aria-hidden />
         {t("final.call")}
@@ -23,7 +23,7 @@ export function MobileStickyBar() {
         target="_blank"
         rel="noopener noreferrer"
         data-testid="sticky-whatsapp-button"
-        className="flex h-14 flex-col items-center justify-center gap-0.5 border-x border-zinc-800 text-[11px] font-semibold text-foreground transition-colors hover:text-gold"
+        className="flex h-14 flex-col items-center justify-center gap-0.5 border-x border-border text-[11px] font-semibold text-foreground transition-colors hover:text-gold-deep"
       >
         <MessageCircle className="h-4 w-4 text-gold" aria-hidden />
         {t("final.wa")}
@@ -33,7 +33,7 @@ export function MobileStickyBar() {
         target="_blank"
         rel="noopener noreferrer"
         data-testid="sticky-directions-button"
-        className="flex h-14 flex-col items-center justify-center gap-0.5 text-[11px] font-semibold text-foreground transition-colors hover:text-gold"
+        className="flex h-14 flex-col items-center justify-center gap-0.5 text-[11px] font-semibold text-foreground transition-colors hover:text-gold-deep"
       >
         <Navigation className="h-4 w-4 text-gold" aria-hidden />
         {t("final.dir")}

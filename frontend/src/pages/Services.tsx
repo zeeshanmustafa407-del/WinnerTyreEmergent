@@ -36,7 +36,7 @@ export default function Services() {
                   id={s.slug}
                   data-testid={`service-block-${s.slug}`}
                   className={cn(
-                    "grid overflow-hidden rounded-lg border border-zinc-800/80 bg-panel md:grid-cols-2",
+                    "grid overflow-hidden rounded-lg border border-border bg-panel md:grid-cols-2",
                   )}
                 >
                   <div className={cn("relative min-h-56 md:min-h-72", i % 2 === 1 && "md:order-2")}>
@@ -80,7 +80,7 @@ export default function Services() {
                       <a
                         href={TEL_HREF}
                         data-testid={`service-call-${s.slug}`}
-                        className="inline-flex h-10 items-center gap-2 rounded-md border border-zinc-700 px-5 text-[13px] font-semibold text-foreground transition-colors hover:border-gold hover:text-gold"
+                        className="inline-flex h-10 items-center gap-2 rounded-md border border-border px-5 text-[13px] font-semibold text-foreground transition-colors hover:border-gold hover:text-gold"
                       >
                         <Phone className="h-3.5 w-3.5" aria-hidden />
                         {t("location.call")}

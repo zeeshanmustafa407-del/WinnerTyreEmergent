@@ -7,7 +7,7 @@ export function Stars({ rating, className = "h-3.5 w-3.5" }: { rating: number; c
       {[1, 2, 3, 4, 5].map((i) => (
         <Star
           key={i}
-          className={`${className} ${i <= rating ? "fill-gold text-gold" : "fill-zinc-700 text-zinc-700"}`}
+          className={`${className} ${i <= rating ? "fill-gold text-gold" : "fill-black/12 text-black/12"}`}
           aria-hidden
         />
       ))}

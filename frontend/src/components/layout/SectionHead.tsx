@@ -21,10 +21,10 @@ export function SectionHead({
         data-testid={testid ? `${testid}-kicker` : undefined}
         className={cn(
           "flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.22em] text-gold",
-          light && "text-[#8A6D1C]",
+          light && "text-gold-deep",
         )}
       >
-        <span className={cn("h-px w-8 bg-gold", light && "bg-[#8A6D1C]")} aria-hidden />
+        <span className={cn("h-px w-8 bg-gold", light && "bg-gold-deep")} aria-hidden />
         {kicker}
       </p>
       <h2
@@ -34,7 +34,7 @@ export function SectionHead({
         {title}
       </h2>
       {sub ? (
-        <p className={cn("mt-4 text-base leading-relaxed text-muted-foreground", light && "text-zinc-600")}>{sub}</p>
+        <p className={cn("mt-4 text-base leading-relaxed text-muted-foreground", light && "text-muted-foreground")}>{sub}</p>
       ) : null}
     </div>
   );

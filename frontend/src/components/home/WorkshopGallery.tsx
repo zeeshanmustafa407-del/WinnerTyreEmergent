@@ -37,7 +37,7 @@ export function WorkshopGallery() {
             <Reveal key={s.cap} delay={i * 80} className={cn(s.offset)}>
               <figure
                 data-testid={`workshop-photo-${i + 1}`}
-                className="group relative overflow-hidden rounded-lg border border-zinc-800/80"
+                className="group relative overflow-hidden rounded-lg border border-border"
               >
                 <img
                   src={s.src}
@@ -47,7 +47,7 @@ export function WorkshopGallery() {
                   height={1000}
                   className="h-72 w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105 lg:h-80"
                 />
-                <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent p-4 text-xs font-semibold tracking-wide text-zinc-200">
+                <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent p-4 text-xs font-semibold tracking-wide text-foreground">
                   {s.cap}
                 </figcaption>
               </figure>

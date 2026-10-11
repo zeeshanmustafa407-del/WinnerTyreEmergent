@@ -39,7 +39,7 @@ export function StackTab() {
           One plugin per job. Nothing here is exotic — every item has a free tier, and the whole stack
           runs comfortably on shared hosting in Qatar.
         </p>
-        <div className="mt-5 overflow-x-auto rounded-md border border-zinc-800">
+        <div className="mt-5 overflow-x-auto rounded-md border border-border">
           <Table>
             <TableHeader>
               <TableRow className="hover:bg-transparent">
@@ -63,7 +63,7 @@ export function StackTab() {
 
       <section data-testid="guide-pages-table">
         <h3 className="font-heading text-lg font-bold tracking-tight">2 · Page map</h3>
-        <div className="mt-5 overflow-x-auto rounded-md border border-zinc-800">
+        <div className="mt-5 overflow-x-auto rounded-md border border-border">
           <Table>
             <TableHeader>
               <TableRow className="hover:bg-transparent">
@@ -78,7 +78,7 @@ export function StackTab() {
                 <TableRow key={url}>
                   <TableCell className="font-semibold text-foreground">{page}</TableCell>
                   <TableCell className="font-mono text-xs text-gold" dir="ltr">{url}</TableCell>
-                  <TableCell className="text-[13px] text-zinc-300">{template}</TableCell>
+                  <TableCell className="text-[13px] text-muted-foreground">{template}</TableCell>
                   <TableCell className="text-muted-foreground">{notes}</TableCell>
                 </TableRow>
               ))}
@@ -101,7 +101,7 @@ export function StackTab() {
         <h3 className="font-heading text-lg font-bold tracking-tight">4 · If Elementor Pro is unavailable</h3>
         <div className="mt-5 space-y-3">
           {PRO_FALLBACKS.map(([feature, fallback]) => (
-            <div key={feature} className="rounded-md border border-zinc-800 bg-panel p-4">
+            <div key={feature} className="rounded-md border border-border bg-panel p-4">
               <p className="text-sm font-semibold text-foreground">{feature}</p>
               <p className="mt-1 text-[13px] leading-relaxed text-muted-foreground">{fallback}</p>
             </div>
@@ -114,7 +114,12 @@ export function StackTab() {
           <li>Form notification mailbox — SMTP credentials (host or transactional email account) are not yet configured; without them Fluent Forms stores submissions but sends no email.</li>
           <li>GA4 measurement ID — conversion tracking (call / WhatsApp / directions / form) is specified in the SEO &amp; QA tab but inert without an ID.</li>
           <li>Authentic workshop photographs — current imagery is licensed placeholder and must be replaced with the owner's own photos.</li>
-          <li>Official brand logo assets for the Tyres &amp; Brands grid — the mockup uses typographic wordmarks by design.</li>
+          <li>
+            Brand logos — the site ships the manufacturers' real logos as local SVGs in{" "}
+            <code className="text-gold-deep">/brands/*.svg</code>, used purely as nominative "brands we source"
+            reference with no dealership claim. Before launch, request each distributor's official asset pack
+            (and written permission where a distributor requires it), then drop the files in at the same paths.
+          </li>
           <li>Owner confirmation of the final services list (currently mirroring the verified Google profile).</li>
         </ul>
       </Alert>

@@ -14,12 +14,12 @@ const STEPS = [
 export function HowItWorks() {
   const { t } = useLang();
   return (
-    <section data-testid="how-section" className="border-y border-zinc-800/80 bg-panel">
+    <section data-testid="how-section" className="border-y border-border bg-panel">
       <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
         <SectionHead kicker={t("how.kicker")} title={t("how.h2")} testid="how" />
         <div className="relative mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {/* connector line (desktop) */}
-          <div aria-hidden className="absolute start-0 end-0 top-5 hidden h-px bg-zinc-800 lg:block" />
+          <div aria-hidden className="absolute start-0 end-0 top-5 hidden h-px bg-border lg:block" />
           {STEPS.map((s, i) => (
             <Reveal key={s.t} delay={i * 90}>
               <div data-testid={`how-step-${i + 1}`} className="relative">

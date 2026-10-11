@@ -1,6 +1,5 @@
-import { cn } from "@/lib/utils";
-
-// Compact inner-page hero band. `image` dims a background photo under the same graphite scrim.
+// Compact inner-page hero band, white-and-gold: ink type on a warm off-white field, with an
+// optional photograph fading in from the trailing edge (mirrored automatically under RTL).
 export function PageHero({
   kicker,
   title,
@@ -15,25 +14,39 @@ export function PageHero({
   testid?: string;
 }) {
   return (
-    <section data-testid={testid ? `${testid}-hero` : "page-hero"} className="noise relative isolate overflow-hidden border-b border-zinc-800/80 bg-panel">
+    <section
+      data-testid={testid ? `${testid}-hero` : "page-hero"}
+      className="noise relative isolate overflow-hidden border-b border-border bg-panel"
+    >
       {image ? (
         <>
-          <img src={image} alt="" aria-hidden className="absolute inset-0 -z-20 h-full w-full object-cover opacity-40" loading="eager" />
-          <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(to_right,rgba(11,12,14,0.92),rgba(11,12,14,0.6))] rtl:bg-[linear-gradient(to_left,rgba(11,12,14,0.92),rgba(11,12,14,0.6))]" />
+          <img
+            src={image}
+            alt=""
+            aria-hidden
+            className="absolute inset-y-0 end-0 -z-20 hidden h-full w-1/2 object-cover lg:block"
+            loading="eager"
+          />
+          {/* fade the photo into the panel so the headline never fights it */}
+          <div
+            aria-hidden
+            className="absolute inset-0 -z-10 hidden bg-[linear-gradient(to_right,var(--panel)_0%,var(--panel)_52%,rgba(250,248,243,0.35)_78%,rgba(250,248,243,0.15)_100%)] rtl:bg-[linear-gradient(to_left,var(--panel)_0%,var(--panel)_52%,rgba(250,248,243,0.35)_78%,rgba(250,248,243,0.15)_100%)] lg:block"
+          />
         </>
       ) : null}
+
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
-        <p className="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.22em] text-gold">
+        <p className="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-deep">
           <span className="h-px w-8 bg-gold" aria-hidden />
           {kicker}
         </p>
         <h1
           data-testid={testid ? `${testid}-title` : undefined}
-          className="mt-4 max-w-3xl font-heading text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-5xl"
+          className="mt-4 max-w-2xl font-heading text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl lg:text-5xl"
         >
           {title}
         </h1>
-        {sub ? <p className="mt-5 max-w-2xl text-base leading-relaxed text-zinc-300">{sub}</p> : null}
+        {sub ? <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted-foreground">{sub}</p> : null}
       </div>
     </section>
   );

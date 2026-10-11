@@ -9,10 +9,10 @@ export function Alert({ title, children, tone = "info", testid }: { title: strin
       data-testid={testid}
       className={cn(
         "rounded-md border p-5",
-        tone === "warn" ? "border-amber-900/60 bg-[#221A08]/50" : "border-zinc-800 bg-panel",
+        tone === "warn" ? "border-gold/40 bg-gold-tint" : "border-border bg-panel",
       )}
     >
-      <p className={cn("flex items-center gap-2 text-sm font-bold", tone === "warn" ? "text-gold" : "text-foreground")}>
+      <p className={cn("flex items-center gap-2 text-sm font-bold", tone === "warn" ? "text-gold-deep" : "text-foreground")}>
         {tone === "warn" ? <AlertTriangle className="h-4 w-4" aria-hidden /> : <Info className="h-4 w-4" aria-hidden />}
         {title}
       </p>

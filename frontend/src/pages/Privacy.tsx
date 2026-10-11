@@ -31,7 +31,7 @@ export default function Privacy() {
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{t(s.p)}</p>
               </div>
             ))}
-            <p className="border-t border-zinc-800/80 pt-6 text-xs text-zinc-500">
+            <p className="border-t border-border pt-6 text-xs text-muted-foreground">
               {t("p.privacy.updated")}: 2026
             </p>
           </Reveal>

@@ -3,6 +3,7 @@ import { ArrowUpRight, MessageCircle } from "lucide-react";
 import { useLang, pick } from "@/lib/i18n";
 import { usePageMeta } from "@/lib/seo";
 import { useSiteContent } from "@/lib/useSiteContent";
+import { brandLogo } from "@/lib/brandLogos";
 import { IMG, waHref } from "@/lib/business";
 import { PageHero } from "@/components/layout/PageHero";
 import { Reveal } from "@/components/Reveal";
@@ -31,18 +32,28 @@ export default function Tyres() {
               <Reveal key={b.name} delay={(i % 4) * 70}>
                 <article
                   data-testid={`tyres-brand-card-${b.name.toLowerCase()}`}
-                  className="group flex h-full flex-col rounded-lg border border-zinc-800/80 bg-panel p-6 transition-all duration-200 hover:-translate-y-1 hover:border-gold/40"
+                  className="brand-logo-card group flex h-full flex-col rounded-lg border border-border bg-card p-6 transition-all duration-200 hover:-translate-y-1 hover:border-gold/50 hover:shadow-[0_12px_32px_rgba(11,11,12,0.08)]"
                 >
-                  <div className="flex items-baseline justify-between gap-2" dir="ltr">
-                    <h2 className="font-heading text-xl font-extrabold tracking-tight">{b.name}</h2>
-                    <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-gold">
+                  <div className="flex h-10 items-center" dir="ltr">
+                    {brandLogo(b.name) ? (
+                      <img
+                        src={brandLogo(b.name)}
+                        alt={`${b.name} logo`}
+                        loading="lazy"
+                        className="brand-logo h-7 w-auto max-w-[150px] object-contain"
+                      />
+                    ) : null}
+                  </div>
+                  <div className="mt-4 flex items-baseline justify-between gap-2" dir="ltr">
+                    <h2 className="font-heading text-base font-bold tracking-tight">{b.name}</h2>
+                    <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-gold-deep">
                       {pick(lang, b.tier_en, b.tier_ar)}
                     </span>
                   </div>
                   <p className="mt-1 text-xs text-muted-foreground">
                     {t("brands.origin")}: {pick(lang, b.origin_en, b.origin_ar)}
                   </p>
-                  <p className="mt-4 flex-1 text-[13px] leading-relaxed text-zinc-300">{pick(lang, b.desc_en, b.desc_ar)}</p>
+                  <p className="mt-4 flex-1 text-[13px] leading-relaxed text-muted-foreground">{pick(lang, b.desc_en, b.desc_ar)}</p>
                   <a
                     href={waHref(`Tyre enquiry — brand: ${b.name}. Please share available sizes and today's price.`)}
                     target="_blank"
@@ -68,7 +79,7 @@ export default function Tyres() {
         </div>
       </section>
 
-      <section data-testid="tyres-size-explainer" className="border-y border-zinc-800/80 bg-panel">
+      <section data-testid="tyres-size-explainer" className="border-y border-border bg-panel">
         <div className="mx-auto grid max-w-7xl gap-12 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:px-8">
           <div>
             <h2 className="font-heading text-2xl font-bold tracking-tight sm:text-3xl">{t("p.tyres.sizeH")}</h2>

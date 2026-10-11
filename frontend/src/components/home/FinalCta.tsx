@@ -22,7 +22,7 @@ export function FinalCta() {
               <a
                 href={TEL_HREF}
                 data-testid="final-call-button"
-                className="inline-flex h-12 items-center justify-center gap-2 rounded-md bg-ink px-7 text-sm font-bold text-gold transition-all duration-200 hover:bg-zinc-900 active:scale-[0.98]"
+                className="inline-flex h-12 items-center justify-center gap-2 rounded-md bg-ink px-7 text-sm font-bold text-gold transition-all duration-200 hover:bg-ink/90 active:scale-[0.98]"
               >
                 <Phone className="h-4 w-4" aria-hidden />
                 {t("final.call")}

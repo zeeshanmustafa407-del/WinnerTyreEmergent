@@ -27,7 +27,7 @@ export function FaqSection() {
                 <div
                   data-testid={`faq-item-${i + 1}`}
                   className={cn(
-                    "border-b border-zinc-800/80 transition-colors duration-200",
+                    "border-b border-border transition-colors duration-200",
                     isOpen && "border-gold/30",
                   )}
                 >

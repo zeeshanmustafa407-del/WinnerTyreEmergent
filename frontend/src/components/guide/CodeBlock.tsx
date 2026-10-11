@@ -18,22 +18,22 @@ export function CodeBlock({ code, label, testid }: { code: string; label?: strin
   };
 
   return (
-    <div data-testid={testid} className="relative overflow-hidden rounded-md border border-zinc-800 bg-[#0B0C0E]">
+    <div data-testid={testid} className="relative overflow-hidden rounded-md border border-border bg-[#0B0C0E]">
       {label ? (
-        <div className="flex items-center justify-between gap-3 border-b border-zinc-800 px-4 py-2">
-          <span className="text-[11px] font-semibold uppercase tracking-wider text-zinc-500">{label}</span>
+        <div className="flex items-center justify-between gap-3 border-b border-border px-4 py-2">
+          <span className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">{label}</span>
           <button
             type="button"
             onClick={copy}
             data-testid={testid ? `${testid}-copy-button` : undefined}
-            className="inline-flex items-center gap-1.5 rounded border border-zinc-700 px-2 py-1 text-[11px] font-semibold text-zinc-300 transition-colors hover:border-gold hover:text-gold"
+            className="inline-flex items-center gap-1.5 rounded border border-border px-2 py-1 text-[11px] font-semibold text-muted-foreground transition-colors hover:border-gold hover:text-gold"
           >
             {copied ? <Check className="h-3 w-3 text-gold" aria-hidden /> : <Copy className="h-3 w-3" aria-hidden />}
             {copied ? "Copied" : "Copy"}
           </button>
         </div>
       ) : null}
-      <pre className="overflow-x-auto p-4 pe-12 text-[12px] leading-relaxed text-zinc-300">
+      <pre className="overflow-x-auto p-4 pe-12 text-[12px] leading-relaxed text-muted-foreground">
         <code>{code}</code>
       </pre>
       {!label ? (
@@ -41,7 +41,7 @@ export function CodeBlock({ code, label, testid }: { code: string; label?: strin
           type="button"
           onClick={copy}
           aria-label="Copy code"
-          className="absolute end-3 top-3 rounded border border-zinc-700 bg-panel p-1.5 text-zinc-300 transition-colors hover:border-gold hover:text-gold"
+          className="absolute end-3 top-3 rounded border border-border bg-panel p-1.5 text-muted-foreground transition-colors hover:border-gold hover:text-gold"
         >
           {copied ? <Check className="h-3.5 w-3.5 text-gold" aria-hidden /> : <Copy className="h-3.5 w-3.5" aria-hidden />}
         </button>

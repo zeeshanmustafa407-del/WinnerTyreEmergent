@@ -16,7 +16,10 @@ It is NOT the production site — production is rebuilt in WordPress per the gui
   repair, rotation & balancing, oil change, brake pads, parts & accessories, 24-hour service.
   Wheel alignment / TPMS / roadside rescue are NOT claimed (unverified).
 - Brands: "Brands we source" wording (no authorised-dealer claims): Michelin, Bridgestone,
-  Pirelli, Continental, Yokohama, Dunlop, Kumho, Nexen.
+  Pirelli, Continental, Hankook, Toyo, Falken, BFGoodrich. These eight were chosen because
+  each has a REAL logo asset stored locally at frontend/public/brands/<name>.svg (sourced from
+  Wikimedia Commons). Logos render grey at rest, full brand colour on hover (.brand-logo).
+  Nominative reference use only — no dealership claim anywhere on the site.
 
 ## Data model (Mongo `app` DB, seeded by `backend/seed.py` — idempotent)
 - `services`, `brands`, `reviews`, `faqs`, `business` (doc key=main) — bilingual fields
@@ -28,7 +31,11 @@ It is NOT the production site — production is rebuilt in WordPress per the gui
   unique, brands name unique, business key unique).
 
 ## Frontend
-- Dark automotive theme by default: #0B0C0E / #121418 / gold #DAA520; Manrope (headings) +
+- WHITE & GOLD theme taken from the client's official logo (public/winner-logo-full.png):
+  white #FFFFFF page, warm panels #FAF8F3 / #F4F1E7, crown gold #C29E2F (fills),
+  gold-deep #7A5F15 (gold TEXT on white — AA 6.0:1), gold-soft #E8CE74 (hover),
+  ink #0B0B0C (text + the single dark "Why choose us" band + announcement strip).
+  Hero is a light asymmetric split (type left, photo in a gold frame right). Manrope (headings) +
   Plus Jakarta Sans (body) via @fontsource-variable; Arabic uses system fallbacks (production
   font: IBM Plex Sans Arabic — see guide).
 - Full **EN/AR bilingual with RTL**: `src/lib/i18n.tsx` dictionary + `LanguageProvider`

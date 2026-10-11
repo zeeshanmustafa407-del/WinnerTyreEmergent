@@ -35,7 +35,7 @@ export default function About() {
               </Reveal>
             ))}
             <Reveal delay={150}>
-              <figure data-testid="about-photo" className="overflow-hidden rounded-lg border border-zinc-800/80">
+              <figure data-testid="about-photo" className="overflow-hidden rounded-lg border border-border">
                 <img
                   src={IMG.dohaNight}
                   alt="Doha skyline at night"
@@ -44,7 +44,7 @@ export default function About() {
                   height={900}
                   className="h-64 w-full object-cover"
                 />
-                <figcaption className="border-t border-zinc-800/80 bg-panel px-4 py-3 text-xs text-muted-foreground">
+                <figcaption className="border-t border-border bg-panel px-4 py-3 text-xs text-muted-foreground">
                   {t("footer.mv")}
                 </figcaption>
               </figure>
@@ -53,22 +53,22 @@ export default function About() {
 
           <aside>
             <Reveal delay={100}>
-              <div data-testid="about-facts-card" className="rounded-lg border border-zinc-800/80 bg-panel p-6">
+              <div data-testid="about-facts-card" className="rounded-lg border border-border bg-panel p-6">
                 <h3 className="font-heading text-base font-bold tracking-tight">{t("p.about.areaH")}</h3>
                 <ul className="mt-5 space-y-4 text-sm">
                   <li className="flex items-start gap-3">
                     <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-gold" aria-hidden />
-                    <span className="text-zinc-300">{pick(lang, b.address_en, b.address_ar)}<br />
+                    <span className="text-muted-foreground">{pick(lang, b.address_en, b.address_ar)}<br />
                       <span className="text-xs text-muted-foreground">{pick(lang, b.area_en, b.area_ar)}</span>
                     </span>
                   </li>
                   <li className="flex items-start gap-3">
                     <Clock className="mt-0.5 h-4 w-4 shrink-0 text-gold" aria-hidden />
-                    <span className="text-zinc-300">{pick(lang, b.hours_en, b.hours_ar)}</span>
+                    <span className="text-muted-foreground">{pick(lang, b.hours_en, b.hours_ar)}</span>
                   </li>
                   <li className="flex items-start gap-3">
                     <Star className="mt-0.5 h-4 w-4 shrink-0 fill-gold text-gold" aria-hidden />
-                    <span className="text-zinc-300" dir="ltr">
+                    <span className="text-muted-foreground" dir="ltr">
                       {b.rating} · {b.review_count} Google reviews
                     </span>
                   </li>

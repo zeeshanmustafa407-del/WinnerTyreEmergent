@@ -41,7 +41,9 @@
     --color-foreground: var(--foreground);
     --color-background: var(--background);
     --color-gold: var(--gold);
+    --color-gold-deep: var(--gold-deep);
     --color-gold-soft: var(--gold-soft);
+    --color-gold-tint: var(--gold-tint);
     --color-ink: var(--ink);
     --color-panel: var(--panel);
     --color-panel-2: var(--panel-2);
@@ -54,74 +56,83 @@
     --radius-4xl: calc(var(--radius) * 2.6);
 }
 
-/* Sovereign automotive dark — dark-by-default (Winner gold #DAA520 on graphite). */
+/*
+  Winner Tyre Trading — white & gold, taken straight from the official logo:
+  crown gold #C29E2F, logo black #0B0B0C, white field #FFFFFF.
+  --gold      solid fills (buttons, bars, rules) — ink text on top (8.2:1)
+  --gold-deep gold TEXT on white (6.0:1 — passes AA; plain --gold would not)
+  --gold-soft hover/highlight brightening
+*/
 :root {
-    --background: #0B0C0E;
-    --foreground: #F4F4F5;
-    --card: #121418;
-    --card-foreground: #F4F4F5;
-    --popover: #121418;
-    --popover-foreground: #F4F4F5;
-    --primary: #DAA520;
-    --primary-foreground: #0B0C0E;
-    --secondary: #1A1D24;
-    --secondary-foreground: #F4F4F5;
-    --muted: #16181D;
-    --muted-foreground: #A1A1AA;
-    --accent: #1A1D24;
-    --accent-foreground: #F5C242;
-    --destructive: #EF4444;
-    --border: rgba(255, 255, 255, 0.08);
-    --input: rgba(255, 255, 255, 0.12);
-    --ring: #DAA520;
-    --chart-1: #DAA520;
-    --chart-2: #8A6D1C;
-    --chart-3: #F5C242;
-    --chart-4: #4B5563;
-    --chart-5: #1A1D24;
+    --background: #FFFFFF;
+    --foreground: #0B0B0C;
+    --card: #FFFFFF;
+    --card-foreground: #0B0B0C;
+    --popover: #FFFFFF;
+    --popover-foreground: #0B0B0C;
+    --primary: #C29E2F;
+    --primary-foreground: #0B0B0C;
+    --secondary: #F4F1E7;
+    --secondary-foreground: #0B0B0C;
+    --muted: #F6F5F1;
+    --muted-foreground: #57575E;
+    --accent: #F4F1E7;
+    --accent-foreground: #7A5F15;
+    --destructive: #DC2626;
+    --border: rgba(11, 11, 12, 0.10);
+    --input: rgba(11, 11, 12, 0.16);
+    --ring: #C29E2F;
+    --chart-1: #C29E2F;
+    --chart-2: #7A5F15;
+    --chart-3: #E8CE74;
+    --chart-4: #57575E;
+    --chart-5: #F4F1E7;
     --radius: 0.5rem;
-    --sidebar: #121418;
-    --sidebar-foreground: #F4F4F5;
-    --sidebar-primary: #DAA520;
-    --sidebar-primary-foreground: #0B0C0E;
-    --sidebar-accent: #1A1D24;
-    --sidebar-accent-foreground: #F5C242;
-    --sidebar-border: rgba(255, 255, 255, 0.08);
-    --sidebar-ring: #DAA520;
-    --gold: #DAA520;
-    --gold-soft: #F5C242;
-    --ink: #0B0C0E;
-    --panel: #121418;
-    --panel-2: #1A1D24;
+    --sidebar: #FAF8F3;
+    --sidebar-foreground: #0B0B0C;
+    --sidebar-primary: #C29E2F;
+    --sidebar-primary-foreground: #0B0B0C;
+    --sidebar-accent: #F4F1E7;
+    --sidebar-accent-foreground: #7A5F15;
+    --sidebar-border: rgba(11, 11, 12, 0.10);
+    --sidebar-ring: #C29E2F;
+    --gold: #C29E2F;
+    --gold-deep: #7A5F15;
+    --gold-soft: #E8CE74;
+    --gold-tint: #FBF7EA;
+    --ink: #0B0B0C;
+    --panel: #FAF8F3;
+    --panel-2: #F4F1E7;
 }
 
+/* Kept in sync so any `.dark`-scoped shadcn internals stay legible. */
 .dark {
-    --background: #0B0C0E;
-    --foreground: #F4F4F5;
-    --card: #121418;
-    --card-foreground: #F4F4F5;
-    --popover: #121418;
-    --popover-foreground: #F4F4F5;
-    --primary: #DAA520;
-    --primary-foreground: #0B0C0E;
-    --secondary: #1A1D24;
-    --secondary-foreground: #F4F4F5;
-    --muted: #16181D;
-    --muted-foreground: #A1A1AA;
-    --accent: #1A1D24;
-    --accent-foreground: #F5C242;
-    --destructive: #EF4444;
-    --border: rgba(255, 255, 255, 0.08);
-    --input: rgba(255, 255, 255, 0.12);
-    --ring: #DAA520;
-    --sidebar: #121418;
-    --sidebar-foreground: #F4F4F5;
-    --sidebar-primary: #DAA520;
-    --sidebar-primary-foreground: #0B0C0E;
-    --sidebar-accent: #1A1D24;
-    --sidebar-accent-foreground: #F5C242;
-    --sidebar-border: rgba(255, 255, 255, 0.08);
-    --sidebar-ring: #DAA520;
+    --background: #FFFFFF;
+    --foreground: #0B0B0C;
+    --card: #FFFFFF;
+    --card-foreground: #0B0B0C;
+    --popover: #FFFFFF;
+    --popover-foreground: #0B0B0C;
+    --primary: #C29E2F;
+    --primary-foreground: #0B0B0C;
+    --secondary: #F4F1E7;
+    --secondary-foreground: #0B0B0C;
+    --muted: #F6F5F1;
+    --muted-foreground: #57575E;
+    --accent: #F4F1E7;
+    --accent-foreground: #7A5F15;
+    --destructive: #DC2626;
+    --border: rgba(11, 11, 12, 0.10);
+    --input: rgba(11, 11, 12, 0.16);
+    --ring: #C29E2F;
+    --sidebar: #FAF8F3;
+    --sidebar-foreground: #0B0B0C;
+    --sidebar-primary: #C29E2F;
+    --sidebar-primary-foreground: #0B0B0C;
+    --sidebar-accent: #F4F1E7;
+    --sidebar-accent-foreground: #7A5F15;
+    --sidebar-border: rgba(11, 11, 12, 0.10);
+    --sidebar-ring: #C29E2F;
 }
 
 @layer base {
@@ -135,7 +146,7 @@
     @apply font-sans scroll-smooth;
     }
   ::selection {
-    background: rgba(218, 165, 32, 0.35);
+    background: rgba(194, 158, 47, 0.28);
   }
 }
 
@@ -169,19 +180,30 @@
   to { transform: translateX(-50%); }
 }
 .marquee-track {
-  animation: wtt-marquee 36s linear infinite;
+  animation: wtt-marquee 40s linear infinite;
 }
 .marquee:hover .marquee-track {
   animation-play-state: paused;
 }
 
-/* ── Carbon-grain texture (3% — barely there, kills flat-black banding) ─────── */
+/* ── Real brand logos: calm grey at rest, true brand colour on hover ───────── */
+.brand-logo {
+  filter: grayscale(1) contrast(0.85) opacity(0.65);
+  transition: filter 0.24s ease, transform 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.brand-logo:hover,
+.brand-logo-card:hover .brand-logo {
+  filter: none;
+  transform: scale(1.03);
+}
+
+/* ── Paper-grain texture (3% — stops large white fields banding) ───────────── */
 .noise::after {
   content: "";
   position: absolute;
   inset: 0;
   pointer-events: none;
-  opacity: 0.03;
+  opacity: 0.025;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
@@ -195,6 +217,7 @@
     animation: none !important;
   }
   .marquee-track { animation: none; }
+  .brand-logo { transition: none; }
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;

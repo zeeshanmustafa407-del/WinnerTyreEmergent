@@ -21,7 +21,7 @@ import { Textarea } from "@/components/ui/textarea";
 export function SidewallDiagram() {
   const { t } = useLang();
   return (
-    <div data-testid="sidewall-diagram" className="rounded-lg border border-zinc-800/80 bg-panel p-5" dir="ltr">
+    <div data-testid="sidewall-diagram" className="rounded-lg border border-border bg-panel p-5" dir="ltr">
       <p className="text-xs font-semibold uppercase tracking-[0.18em] text-gold">{t("enquiry.explainerTitle")}</p>
       <svg viewBox="0 0 340 210" className="mt-3 w-full" role="img" aria-label="Tyre sidewall diagram: 205/55 R16">
         {/* tyre cross-section */}
@@ -37,19 +37,19 @@ export function SidewallDiagram() {
           return <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} stroke="#3F3F46" strokeWidth="3" />;
         })}
         {/* size code on the sidewall */}
-        <text x="120" y="83" textAnchor="middle" fill="#F5C242" fontSize="15" fontWeight="700" fontFamily="Manrope, sans-serif">
+        <text x="120" y="83" textAnchor="middle" fill="#E8CE74" fontSize="15" fontWeight="700" fontFamily="Manrope, sans-serif">
           205/55 R16
         </text>
         {/* annotations */}
-        <line x1="120" y1="17" x2="205" y2="30" stroke="#DAA520" strokeWidth="1" />
-        <circle cx="120" cy="17" r="3" fill="#DAA520" />
-        <text x="212" y="34" fill="#E4E4E7" fontSize="12">205 — Width</text>
-        <line x1="205" y1="90" x2="238" y2="88" stroke="#DAA520" strokeWidth="1" />
-        <circle cx="205" cy="90" r="3" fill="#DAA520" />
-        <text x="245" y="92" fill="#E4E4E7" fontSize="12">55 — Aspect</text>
-        <line x1="152" y1="140" x2="196" y2="150" stroke="#DAA520" strokeWidth="1" />
-        <circle cx="152" cy="140" r="3" fill="#DAA520" />
-        <text x="203" y="154" fill="#E4E4E7" fontSize="12">R16 — Rim</text>
+        <line x1="120" y1="17" x2="205" y2="30" stroke="#C29E2F" strokeWidth="1" />
+        <circle cx="120" cy="17" r="3" fill="#C29E2F" />
+        <text x="212" y="34" fill="#0B0B0C" fontSize="12" fontWeight="600">205 — Width</text>
+        <line x1="205" y1="90" x2="238" y2="88" stroke="#C29E2F" strokeWidth="1" />
+        <circle cx="205" cy="90" r="3" fill="#C29E2F" />
+        <text x="245" y="92" fill="#0B0B0C" fontSize="12" fontWeight="600">55 — Aspect</text>
+        <line x1="152" y1="140" x2="196" y2="150" stroke="#C29E2F" strokeWidth="1" />
+        <circle cx="152" cy="140" r="3" fill="#C29E2F" />
+        <text x="203" y="154" fill="#0B0B0C" fontSize="12" fontWeight="600">R16 — Rim</text>
       </svg>
       <ul className="mt-3 space-y-1 text-[12px] leading-relaxed text-muted-foreground" dir="ltr">
         <li>• {t("enquiry.explainerW")}</li>
@@ -124,7 +124,7 @@ export function TyreEnquiryTool({ prefillService }: { prefillService?: string })
   ];
 
   return (
-    <section id="enquiry" data-testid="enquiry-section" className="border-y border-zinc-800/80 bg-panel">
+    <section id="enquiry" data-testid="enquiry-section" className="border-y border-border bg-panel">
       <div className="mx-auto grid max-w-7xl gap-12 px-4 py-20 sm:px-6 lg:grid-cols-2 lg:px-8">
         <div>
           <SectionHead kicker={t("enquiry.kicker")} title={t("enquiry.h2")} sub={t("enquiry.sub")} testid="enquiry" />
@@ -138,17 +138,17 @@ export function TyreEnquiryTool({ prefillService }: { prefillService?: string })
         </div>
 
         <Reveal delay={120}>
-          <div data-testid="tyre-enquiry-card" className="rounded-lg border border-zinc-800/80 bg-card p-6 sm:p-8">
+          <div data-testid="tyre-enquiry-card" className="rounded-lg border border-border bg-card p-6 sm:p-8">
             {done ? (
               <div data-testid="enquiry-success-panel" className="py-6 text-center" aria-live="polite">
-                <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold/40 bg-[#221A08]">
+                <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-gold/40 bg-gold-tint">
                   <CheckCircle2 className="h-7 w-7 text-gold" aria-hidden />
                 </div>
                 <h3 className="mt-5 font-heading text-2xl font-bold tracking-tight">{t("enquiry.successTitle")}</h3>
                 <p className="mx-auto mt-3 max-w-sm text-sm leading-relaxed text-muted-foreground">
                   {t("enquiry.successBody")}
                 </p>
-                <p className="mt-5 inline-block rounded-md border border-zinc-700 bg-panel px-4 py-2 font-heading text-lg font-bold text-gold" dir="ltr">
+                <p className="mt-5 inline-block rounded-md border border-border bg-panel px-4 py-2 font-heading text-lg font-bold text-gold" dir="ltr">
                   {done.width}/{done.aspect} R{done.rim}
                 </p>
                 <div className="mt-7 flex flex-col gap-3">
@@ -169,7 +169,7 @@ export function TyreEnquiryTool({ prefillService }: { prefillService?: string })
                       setDone(null);
                       setForm({ ...INITIAL });
                     }}
-                    className="inline-flex h-11 items-center justify-center gap-2 rounded-md border border-zinc-700 px-5 text-sm font-semibold text-zinc-300 transition-colors hover:text-white"
+                    className="inline-flex h-11 items-center justify-center gap-2 rounded-md border border-border px-5 text-sm font-semibold text-muted-foreground transition-colors hover:text-foreground"
                   >
                     <RotateCcw className="h-4 w-4" aria-hidden />
                     {t("enquiry.again")}
@@ -181,7 +181,7 @@ export function TyreEnquiryTool({ prefillService }: { prefillService?: string })
                 <div className="grid grid-cols-3 gap-3">
                   {sizeFields.map((f) => (
                     <div key={f.key}>
-                      <Label htmlFor={`enquiry-${f.key}`} className="text-xs text-zinc-400">
+                      <Label htmlFor={`enquiry-${f.key}`} className="text-xs text-muted-foreground">
                         {f.label} <span className="text-gold">*</span>
                       </Label>
                       <Select required value={form[f.key] || ""} onValueChange={set(f.key)}>
@@ -202,7 +202,7 @@ export function TyreEnquiryTool({ prefillService }: { prefillService?: string })
 
                 <div className="mt-4 grid gap-4 sm:grid-cols-2">
                   <div>
-                    <Label htmlFor="enquiry-vehicle" className="text-xs text-zinc-400">
+                    <Label htmlFor="enquiry-vehicle" className="text-xs text-muted-foreground">
                       {t("enquiry.vehicle")}
                     </Label>
                     <Input
@@ -216,7 +216,7 @@ export function TyreEnquiryTool({ prefillService }: { prefillService?: string })
                     />
                   </div>
                   <div>
-                    <Label htmlFor="enquiry-brand" className="text-xs text-zinc-400">
+                    <Label htmlFor="enquiry-brand" className="text-xs text-muted-foreground">
                       {t("enquiry.brand")}
                     </Label>
                     <Select value={form.preferred_brand || "__none"} onValueChange={set("preferred_brand")}>
@@ -239,7 +239,7 @@ export function TyreEnquiryTool({ prefillService }: { prefillService?: string })
 
                 <div className="mt-4 grid gap-4 sm:grid-cols-2">
                   <div>
-                    <Label htmlFor="enquiry-name" className="text-xs text-zinc-400">
+                    <Label htmlFor="enquiry-name" className="text-xs text-muted-foreground">
                       {t("enquiry.name")} <span className="text-gold">*</span>
                     </Label>
                     <Input
@@ -255,7 +255,7 @@ export function TyreEnquiryTool({ prefillService }: { prefillService?: string })
                     />
                   </div>
                   <div>
-                    <Label htmlFor="enquiry-phone" className="text-xs text-zinc-400">
+                    <Label htmlFor="enquiry-phone" className="text-xs text-muted-foreground">
                       {t("enquiry.phone")} <span className="text-gold">*</span>
                     </Label>
                     <Input
@@ -275,7 +275,7 @@ export function TyreEnquiryTool({ prefillService }: { prefillService?: string })
                 </div>
 
                 <div className="mt-4">
-                  <Label htmlFor="enquiry-notes" className="text-xs text-zinc-400">
+                  <Label htmlFor="enquiry-notes" className="text-xs text-muted-foreground">
                     {t("enquiry.notes")}
                   </Label>
                   <Textarea
@@ -304,13 +304,13 @@ export function TyreEnquiryTool({ prefillService }: { prefillService?: string })
                 </div>
 
                 {missing ? (
-                  <p data-testid="enquiry-missing-error" role="alert" className="mt-4 rounded-md border border-amber-900/60 bg-[#221A08]/60 p-3.5 text-[13px] text-amber-200">
+                  <p data-testid="enquiry-missing-error" role="alert" className="mt-4 rounded-md border border-gold/40 bg-gold-tint p-3.5 text-[13px] text-gold-deep">
                     {t("enquiry.missing")}
                   </p>
                 ) : null}
 
                 {failed ? (
-                  <div data-testid="enquiry-error-panel" role="alert" className="mt-4 rounded-md border border-red-900/60 bg-red-950/40 p-3.5 text-[13px] text-red-200">
+                  <div data-testid="enquiry-error-panel" role="alert" className="mt-4 rounded-md border border-destructive/40 bg-red-50 p-3.5 text-[13px] text-red-700">
                     <p className="font-semibold">{t("enquiry.errorTitle")}</p>
                     <p className="mt-1">{t("enquiry.errorBody")}</p>
                     <a href={TEL_HREF} className="mt-2 inline-flex items-center gap-1.5 font-bold text-gold hover:underline">
@@ -329,7 +329,7 @@ export function TyreEnquiryTool({ prefillService }: { prefillService?: string })
                   <Send className="h-4 w-4 rtl:-scale-x-100" aria-hidden />
                   {mutation.isPending ? t("enquiry.submitting") : t("enquiry.submit")}
                 </Button>
-                <p className="mt-3 text-center text-[11px] text-zinc-500">
+                <p className="mt-3 text-center text-[11px] text-muted-foreground">
                   {pick(lang, content.business.hours_en, content.business.hours_ar)}
                 </p>
               </form>
