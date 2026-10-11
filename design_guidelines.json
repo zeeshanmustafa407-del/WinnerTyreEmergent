@@ -1,0 +1,231 @@
+{
+  "project_name": "Winner Tyre Trading - Premium Tyre Shop & Implementation Blueprint",
+  "archetype": "THE PERFORMANCE PRO (Automotive Precision & Sovereign Craft)",
+  "emotional_tone": "High-trust, precision engineering, authoritative automotive craftsmanship, local credibility in Doha, Qatar",
+  "theme_preference": "dark_primary_with_light_neutral_accents",
+  "typography": {
+    "heading_font": "Manrope Variable",
+    "body_font": "Plus Jakarta Sans Variable",
+    "arabic_heading_font": "Manrope Variable, Cairo, system-ui, sans-serif",
+    "font_import": "@import \"@fontsource-variable/manrope\";\n@import \"@fontsource-variable/plus-jakarta-sans\";",
+    "scale_px": {
+      "display": 56,
+      "h1": 44,
+      "h2": 32,
+      "h3": 22,
+      "body": 16,
+      "caption": 14
+    },
+    "typesetting": {
+      "display_classes": "font-heading font-extrabold tracking-tight text-4xl sm:text-5xl lg:text-6xl leading-[1.1]",
+      "h1_classes": "font-heading font-bold tracking-tight text-3xl sm:text-4xl lg:text-5xl leading-tight",
+      "h2_classes": "font-heading font-bold tracking-tight text-2xl sm:text-3xl lg:text-4xl leading-snug",
+      "h3_classes": "font-heading font-semibold text-xl sm:text-2xl leading-normal",
+      "body_classes": "font-sans text-base leading-relaxed",
+      "caption_classes": "font-sans text-sm tracking-wide text-zinc-400 uppercase",
+      "arabic_adjustments": "rtl:font-sans rtl:leading-relaxed rtl:tracking-normal"
+    }
+  },
+  "colors": {
+    "brand_gold": "#DAA520",
+    "brand_gold_hover": "#E5B638",
+    "brand_gold_muted": "#8A6D1C",
+    "surfaces": [
+      {
+        "name": "page",
+        "kind": "solid",
+        "bg": "#0B0C0E",
+        "on_bg": "#F4F4F5",
+        "on_bg_muted": "#A1A1AA"
+      },
+      {
+        "name": "panel",
+        "kind": "solid",
+        "bg": "#121418",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#9CA3AF"
+      },
+      {
+        "name": "panel_elevated",
+        "kind": "solid",
+        "bg": "#1A1D24",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#CBD5E1"
+      },
+      {
+        "name": "inverse",
+        "kind": "solid",
+        "bg": "#F8FAFC",
+        "on_bg": "#090A0C",
+        "on_bg_muted": "#475569"
+      },
+      {
+        "name": "badge_gold",
+        "kind": "solid",
+        "bg": "#221A08",
+        "on_bg": "#F5C242",
+        "on_bg_muted": "#D4AF37"
+      },
+      {
+        "name": "hero",
+        "kind": "image",
+        "contrast_against": "#101216",
+        "guarantee": "scrim: linear-gradient(to right, rgba(11,12,14,0.92) 0%, rgba(11,12,14,0.78) 55%, rgba(11,12,14,0.45) 100%)",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#CBD5E1",
+        "roles": {
+          "link": "#DAA520",
+          "error": "#EF4444",
+          "success": "#22C55E"
+        }
+      },
+      {
+        "name": "glass_header",
+        "kind": "glass",
+        "contrast_against": "#0B0C0E",
+        "guarantee": "backdrop-blur-xl bg-zinc-950/85 border-b border-zinc-800/80",
+        "on_bg": "#F4F4F5",
+        "on_bg_muted": "#9CA3AF"
+      }
+    ],
+    "accent": "#DAA520",
+    "on_accent": "#000000",
+    "border_subtle": "rgba(255, 255, 255, 0.08)",
+    "border_gold_subtle": "rgba(218, 165, 32, 0.25)"
+  },
+  "entry_surfaces": {
+    "/": "split automotive hero — high-impact headline, live 24/7 badge, dual action CTAs left, interactive tyre enquiry widget snapshot + workshop credentials right",
+    "/tyres": "catalog layout — filter panel top/left with real-time size finder, dynamic brand grid right",
+    "/services": "craftsmanship service matrix — individual service deep-dives with turnaround time & booking trigger",
+    "/about": "credibility story — Doha Industrial Area heritage, 24/7 service fleet, genuine workshop visuals",
+    "/reviews": "verified review showcase — 4.8 star Google profile badge with customer sentiment filters",
+    "/contact": "bilingual command center — interactive Doha map, one-click WhatsApp/Call, 26 Al Kassarat St directions",
+    "/wp-guide": "WordPress & Elementor implementation blueprint — developer handoff specifications, token maps, theme builder schema, custom CSS & LocalBusiness JSON-LD"
+  },
+  "visual_enhancers": {
+    "texture": "subtle carbon-grain noise overlay with opacity 0.03",
+    "borders": "1px crisp zinc-800/60 with gold accent edge-glow on active cards",
+    "shadows": "layered dark elevation shadow-[0_12px_40px_rgba(0,0,0,0.6)] with 0 0 1px rgba(255,255,255,0.1)",
+    "badges": "pill-shaped with solid warm dark gold background and high-contrast gold text",
+    "asymmetry": "Mode A Tetris grid for showcase sections with offset stat fillers and wide 32px gaps"
+  },
+  "motion": {
+    "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+    "durations": {
+      "micro": "180ms",
+      "interactive": "240ms",
+      "reveal": "380ms"
+    },
+    "effects": {
+      "card_hover": "transform: translateY(-3px); border-color: rgba(218, 165, 32, 0.4); transition: transform 0.24s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.24s ease",
+      "image_zoom": "scale-105 transition-transform duration-500 ease-out",
+      "reduced_motion": "respects prefers-reduced-motion media query with fade-only fallbacks"
+    }
+  },
+  "accessibility": {
+    "touch_targets": "min 44px x 44px on all interactive mobile buttons",
+    "contrast_ratio": "APCA & WCAG AA compliant: minimum 4.5:1 on body text, 3:1 on large headings",
+    "focus_states": "focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-950",
+    "rtl_support": "full dir='rtl' toggle with mirrored navigation, padding, icons and typography hierarchy"
+  },
+  "business_profile": {
+    "brand_name_en": "Winner Tyre Trading",
+    "brand_name_ar": "شركة وينر لتجارة الإطارات",
+    "address_en": "26 Al Kassarat St, Doha, Qatar",
+    "address_ar": "شارع الكسارات ٢٦، الدوحة، قطر",
+    "phone": "+974 5514 8736",
+    "whatsapp": "+97455148736",
+    "hours": "24 Hours / 7 Days a Week (24/7)",
+    "rating": "4.8 ★ (19 Google Reviews)",
+    "services": [
+      "Tyre Replacement & Fitting",
+      "Mobile Puncture Repair & Vulcanizing",
+      "3D Wheel Balancing & Rotation",
+      "Precision Laser Wheel Alignment",
+      "Express Oil & Filter Change",
+      "Brake Pad Replacement & Inspection",
+      "TPMS Sensor Diagnostic & Calibration",
+      "24/7 Roadside Emergency Tyre Rescue"
+    ],
+    "sourced_brands": [
+      {"name": "Michelin", "origin": "France", "tier": "Ultra Premium", "desc": "Pilot Sport & Primacy series for exceptional grip and high heat resilience in Gulf climates"},
+      {"name": "Bridgestone", "origin": "Japan", "tier": "Premium", "desc": "Potenza & Turanza engineered for superior durability and desert asphalt endurance"},
+      {"name": "Pirelli", "origin": "Italy", "tier": "High Performance", "desc": "P Zero & Scorpion tailored for supercars, luxury sedans and premium SUVs"},
+      {"name": "Continental", "origin": "Germany", "tier": "Premium German", "desc": "SportContact & UltraContact with supreme braking precision and low road noise"},
+      {"name": "Yokohama", "origin": "Japan", "tier": "Performance", "desc": "Geolandar & Advan offering outstanding 4x4 off-road and highway balance"},
+      {"name": "Dunlop", "origin": "Japan/UK", "tier": "Reliable Sport", "desc": "Grandtrek & SP Sport designed for enduring performance in Qatar road conditions"},
+      {"name": "Kumho", "origin": "South Korea", "tier": "Value Performance", "desc": "Ecsta & Crugen delivering premium comfort and exceptional value"},
+      {"name": "Nexen", "origin": "South Korea", "tier": "Value Tier", "desc": "N'Fera & Roadian durable touring tyres with high tread life"}
+    ]
+  },
+  "image_urls": {
+    "hero_automotive": {
+      "url": "https://images.unsplash.com/photo-1616788902258-138db56fe7e5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBjYXIlMjB0eXJlJTIwd2hlZWwlMjBjbG9zZSUyMHVwfGVufDB8fHx8MTc5MTcyODkzN3ww&ixlib=rb-4.1.0&q=85",
+      "description": "High performance luxury car alloy wheel with red Brembo brake caliper and pristine Pirelli P Zero tyre profile",
+      "category": "hero_banner"
+    },
+    "workshop_fitting_action": {
+      "url": "https://images.unsplash.com/photo-1599082267768-4815b2ea6bd2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwxfHx3aGVlbCUyMGFsaWdubWVudCUyMGJhbGFuY2luZyUyMGdhcmFnZXxlbnwwfHx8fDE3OTE3Mjg5Mzd8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Professional tyre mounting and demounting machine in operation at modern automotive facility",
+      "category": "workshop_action"
+    },
+    "workshop_bay_lifts": {
+      "url": "https://images.unsplash.com/photo-1727893119356-1702fe921cf9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwyfHx3aGVlbCUyMGFsaWdubWVudCUyMGJhbGFuY2luZyUyMGdhcmFnZXxlbnwwfHx8fDE3OTE3Mjg5Mzd8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Spacious, well-lit automotive workshop bays with hydraulic lifts and precision equipment",
+      "category": "workshop_facility"
+    },
+    "luxury_wheel_close": {
+      "url": "https://images.unsplash.com/photo-1542377281-73d08e3a10aa?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHw0fHxsdXh1cnklMjBjYXIlMjB0eXJlJTIwd2hlZWwlMjBjbG9zZSUyMHVwfGVufDB8fHx8MTc5MTcyODkzN3ww&ixlib=rb-4.1.0&q=85",
+      "description": "Audi performance wheel with precision machined alloy spokes and low-profile tyre",
+      "category": "services_showcase"
+    },
+    "tyre_thread_macro": {
+      "url": "https://images.unsplash.com/photo-1585252522525-4f9ad48a24ea?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjBjYXIlMjB0eXJlJTIwd2hlZWwlMjBjbG9zZSUyMHVwfGVufDB8fHx8MTc5MTcyODkzN3ww&ixlib=rb-4.1.0&q=85",
+      "description": "Deep macro view of tyre tread patterns showing water evacuation sipes and compound texture",
+      "category": "tyres_brands"
+    },
+    "workshop_technician": {
+      "url": "https://images.unsplash.com/photo-1676018366904-c083ed678e60?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwzfHx3aGVlbCUyMGFsaWdubWVudCUyMGJhbGFuY2luZyUyMGdhcmFnZXxlbnwwfHx8fDE3OTE3Mjg5Mzd8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Certified technician operating computerized dynamic wheel balancer",
+      "category": "service_balancing"
+    }
+  },
+  "component_hierarchy": {
+    "layout_components": [
+      "/frontend/src/components/layout/Navbar.tsx",
+      "/frontend/src/components/layout/Footer.tsx",
+      "/frontend/src/components/layout/AnnouncementBar.tsx",
+      "/frontend/src/components/layout/MobileStickyBar.tsx",
+      "/frontend/src/components/layout/LanguageContext.tsx"
+    ],
+    "interactive_tools": [
+      "/frontend/src/components/home/TyreEnquiryTool.tsx",
+      "/frontend/src/components/home/ServicesSection.tsx",
+      "/frontend/src/components/home/BrandShowcase.tsx",
+      "/frontend/src/components/home/WorkshopGallery.tsx",
+      "/frontend/src/components/home/ReviewsSection.tsx",
+      "/frontend/src/components/home/LocationSection.tsx",
+      "/frontend/src/components/home/FaqSection.tsx",
+      "/frontend/src/components/home/WhyChooseUs.tsx",
+      "/frontend/src/components/home/HowItWorks.tsx"
+    ],
+    "deliverable_blueprint": [
+      "/frontend/src/pages/WpGuide.tsx",
+      "/frontend/src/components/guide/DesignTokensTab.tsx",
+      "/frontend/src/components/guide/ElementorThemeBuilderTab.tsx",
+      "/frontend/src/components/guide/CustomCssTab.tsx",
+      "/frontend/src/components/guide/SchemaJsonLdTab.tsx",
+      "/frontend/src/components/guide/QaChecklistTab.tsx"
+    ]
+  },
+  "instructions_to_main_agent": [
+    "1. THEME & PALETTE: Deliver a sovereign automotive dark aesthetic (#0B0C0E background, #121418 panels, #DAA520 brand gold emblem accent, #F4F4F5 text). NEVER use cheap AI cyan/purple gradients. Keep backgrounds solid, rich, and layered with 1px zinc-800 borders.",
+    "2. HOMEPAGE 14 SECTIONS: Build all 14 mandatory homepage sections in exact sequence: (1) 24/7 Announcement Strip, (2) Sticky Glass Nav with Gold CTA + Lang Toggle + Mobile Drawer, (3) Hero with photo + 'Confidence Starts Where the Road Meets Your Tyres.' headline + dual CTAs (Call Now, Explore Services), (4) Trust & Sourced Brands Showcase ('Brands We Source' wording, 4.8★ 19 reviews), (5) Services Grid with genuine photos & enquiry CTA, (6) Tyre Enquiry Tool (Width/Aspect/Rim/Vehicle/Brand/Contact + working POST /api/enquiries), (7) Why Choose Us (24/7, high heat rated tyres, calibrated balancing, rapid turnaround), (8) Workshop Photography with clear owner-placeholder note, (9) How It Works 3-step process, (10) Genuine Customer Google Reviews & link to Google profile, (11) Location & Contact (26 Al Kassarat St, Google Maps embed & direct directions link, Click-to-call, WhatsApp), (12) Accurate FAQ Accordion, (13) Final 24/7 Emergency Callout CTA, (14) Rich Automotive Footer.",
+    "3. PAGES & ROUTING: In /frontend/src/App.tsx, provide routes for: '/' (Home), '/tyres' (Tyres & Sourced Brands with interactive filter), '/services' (Services deep-dive with individual tabs/details), '/about' (About Winner Tyre Trading Doha), '/reviews' (Google Reviews & Rating details), '/contact' (Contact & Directions with working message form), '/privacy' (Privacy Policy), '/terms' (Terms of Service), and '/wp-guide' (WordPress / Elementor Implementation Deliverable Blueprint).",
+    "4. WORDPRESS / ELEMENTOR IMPLEMENTATION GUIDE PAGE (/wp-guide): Provide an exceptionally thorough, agency-grade blueprint containing: Design Tokens (Hex, HSL, CSS Variables, Typography rules), Theme Builder Architecture (Header, Footer, Single Service template, Archive template, 404), Container-by-Container Elementor Flexbox Specs (Paddings, Gaps, Z-indexes), Copy-Paste Elementor Custom CSS snippets, Recommended WP Plugin Stack (Hello Elementor, Elementor Pro, Polylang/WPML for Arabic RTL, Rank Math SEO, Fluent Forms, Asset CleanUp), LocalBusiness JSON-LD Schema ready to copy, Bilingual & RTL Setup instructions, and a 20-point Production QA Checklist.",
+    "5. BILINGUAL ENGLISH + ARABIC (RTL): Provide seamless bilingual toggle with React Context (LanguageContext.tsx). When Arabic is active, document switches to dir='rtl', applies Arabic typography styling, mirrors all icons (arrows, chevrons), and renders natural automotive Arabic copy for Doha audience.",
+    "6. BACKEND API & MONGODB: In backend/server.py and backend/models/enquiry.py, implement POST /api/enquiries with Pydantic validation (width, aspect, rim, vehicle_make, preferred_brand, customer_name, phone, notes, honeypot spam protection). In backend/seed.py, seed initial reviews, services, tyre brand catalog, and sample enquiries with ensure_indexes(). Ensure frontend gracefully falls back if backend is paused.",
+    "7. MOBILE FIXED ACTION BAR: On mobile screens (<768px), display a sleek fixed bottom bar with [Call 24/7 (+974 5514 8736)], [WhatsApp Direct], and [Google Maps Directions to 26 Al Kassarat St] for immediate roadside and garage conversions.",
+    "8. TESTING ATTRIBUTES: Ensure all buttons, links, inputs, selects, tabs, language toggle, and form triggers include standard data-testid attributes (e.g. data-testid='hero-call-now-button', data-testid='tyre-enquiry-submit-button', data-testid='lang-toggle-button', etc.)."
+  ]
+}
